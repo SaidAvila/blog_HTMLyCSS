@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capacitacion HTML y CSS</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header id="inicio">
+        <h1>Mi blog 100% real no fake</h1>
+        <p>Pagina de prueba para la capacitacion de HTML y CSS</p>
+    </header>
+
+    <section>
+        <article>
+            <p>Said Arturo Avila Valadez</p>
+        </article>
+
+        <article>
+            <h2>Sobre mi</h2>
+            <p>Estudio la carrera en ingenieria en electronica y computacion en el CUValles y actualmente estoy en mi 8vo semestre. Juego minecraft.</p>
+        </article>
+
+        <article>
+            <h2>Proyectos</h2>
+            <p>Cosas random</p>
+
+            <div class="caja">
+                <img src="media/posadaTilin.jpeg" width="500px">
+    
+                <div>
+                    <h3>Posada de los tilines</h3>
+                    <p>La unica posada que se hizo en la carrera con pura celebridad presente.</p>
+                </div>
+            </div>
+
+            <div class="caja">
+                <div>
+                    <h3>Server TilinLand</h3>
+                    <p>Servidor hecho para que cualquiera del CUValles pudiera entrar y divertirse.</p>
+                </div>
+
+                <img src="media/tilinLand.jpeg" width="500px">
+            </div>
+
+            <div class="caja">
+                <img src="media/diabolo.jpeg" width="500px">
+    
+                <div>
+                    <h3>Invocando al diabolo</h3>
+                    <p>Invocando al diabolo en el server con mi tilin el furro.</p>
+                </div>
+            </div>
+
+            <div class="caja">
+                <div>
+                    <h3>Obra negra</h3>
+                    <p>El arqui ayudando en la construccion de las casas del server.</p>
+                </div>
+
+                <img src="media/arqui.jpeg" width="500px">
+            </div>
+
+        </article>
+
+        <article>
+            <h2>Formulario</h2>
+            <form action="#" method="post">
+	            <label for="nombre">Nombre:</label>
+	            <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required>
+
+	            <label for="correo">Correo:</label>
+	            <input id="correo" name="correo" type="email" placeholder="tucorreo@email.com" required>
+
+	            <p>Intereses:</p>
+	            <label><input type="checkbox" name="interes" value="html"> HTML</label>
+	            <label><input type="checkbox" name="interes" value="css"> CSS</label>
+
+	            <p>Nivel:</p>
+	            <label><input type="radio" name="nivel" value="basico" checked> Básico</label>
+	            <label><input type="radio" name="nivel" value="intermedio"> Intermedio</label>
+
+	            <label for="mensaje">Mensaje:</label>
+	            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe aquí..."></textarea>
+
+                <br><br>
+
+	            <label for="pais">País:</label>
+	            <select id="pais" name="pais">
+		            <option value="mx">México</option>
+		            <option value="co">Colombia</option>
+		            <option value="ar">Argentina</option>
+                    <option value="tl">Tilinlandia</option>
+	            </select>
+
+	            <button type="submit">Enviar</button>
+            </form>
+        </article>
+    </section>
+
+    <footer>
+        <p>Aqui acaba la pagina :p</p>
+        <a href="#inicio">Da click aqui para volver al inicio</a>
+    </footer>
+</body>
+
+</html>
